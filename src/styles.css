@@ -1,0 +1,217 @@
+@font-face {
+    font-family: 'allura';
+    src: url('./fonts/allura-regular-webfont.woff2') format('woff2'),
+         url('./fonts/allura-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'cavilenny';
+    src: url('./fonts/cavilenny-webfont.woff2') format('woff2'),
+         url('./fonts/cavilenny-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'nimbus';
+    src: url('./fonts/nimbus-roman-webfont.woff2') format('woff2'),
+         url('./fonts/nimbus-roman-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body, html {
+   height: 100%;
+   width: 100%;
+}
+
+nav {
+   position: absolute;
+   left: 0;
+   top: 0;
+   padding: 5px;
+   display: flex;
+   background-color: rgba(0, 0, 0, 0.397);
+   width: 100vw;
+   height: 60px;
+   align-items: center;
+   justify-content: end;
+   gap: 10px;
+}
+
+nav > img {
+   position: absolute;
+   left: 10px;
+   top: 3px;
+}
+
+nav > div {
+   position: absolute;
+   left: 80px;
+   top: 21px;
+   font-size: 15px;
+   font-weight: bold;
+   color: white;
+   font-family: cavilenny, Helvetica, sans-serif;
+}
+
+#content {
+   position: absolute;
+   top: 60px;
+   left: 27vw;
+   width: 45vw;
+   bottom: 0;
+   height: calc(100vh - 60px);
+   background-color: transparent;
+}
+
+body > img {
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+
+button {
+  height: 36px;
+  width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+  cursor: pointer;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 116, 226, 0.5) -12.74%,
+    rgba(57, 172, 252, 0.271) 56.76%
+  );
+  border: 1px solid rgb(57, 172, 252);
+  color: white; 
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button:hover {
+   background: linear-gradient(
+    90deg,
+    rgba(0, 117, 226, 0.863) -12.74%,
+    rgba(57, 171, 252, 0.822) 56.76%
+  );
+}
+
+.text_restaurant_name {
+   position: absolute;
+   font-family: nimbus, Helvetica, sans-serif;
+   color: rgb(173, 24, 24);
+   text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+   filter: drop-shadow(3px 3px 3px black);
+   font-size: 8rem;
+}
+
+.text_on_circle {
+   position: absolute;
+   font-family: cavilenny, Helvetica, sans-serif;
+   color: rgb(173, 24, 24);
+   text-shadow: -1px 0 rgb(82, 2, 2), 0 1px rgb(82, 2, 2), 1px 0 rgb(82, 2, 2), 0 -1px rgb(82, 2, 2);
+   filter: drop-shadow(3px 3px 3px rgb(43, 36, 36));
+   font-size: 35px;
+   font-weight: bold;
+}
+
+.text_restaurant1,
+.text_restaurant2 {
+   position: absolute;
+   font-family: allura, Helvetica, sans-serif;
+   color: #22150f;
+}
+
+.text_restaurant1 {
+   top: 420px;
+   left: 60px;
+   font-size: 3.5rem;
+}
+
+.text_restaurant2 {
+   top: 480px;
+   left: 20px;
+   font-size: 5.5rem;
+}
+
+.menu_list {
+   position: absolute;
+   top: 0;
+   display: grid;
+   grid-template-columns: 1fr 50px;
+}
+
+.menu_item_name {
+   cursor: pointer;
+}
+
+.menu_item_price {
+   justify-self: end;
+}
+
+.menu_section {
+   grid-column: span 2;
+   text-align: center;
+   font-size: 30px;
+   color: #d1b382;
+   margin-top: 10px;
+}
+
+.menu_position {
+   text-align: left;
+   font-size: 18px;
+   color: white;
+   height: 20px;
+}
+
+.tooltyp_block {
+   position: absolute;
+   left: 0;
+   background-color: #e7e1d5;
+   border: 1px solid white;
+   border-radius: 2px;
+}
+
+.tooltyp_block > div {
+   display: flex;
+}
+
+.tooltyp_block > img {
+   border-radius: 2px 0 0 2px;
+}
+
+.desc_name {
+   font-size: 19px;
+   font-weight: bold;
+   margin-top: 5px;
+   color: brown;
+   text-align: center;
+   font-family: Helvetica, sans-serif;
+}
+
+.desc_section {
+   font-size: 16px;
+   font-weight: bold;
+   margin-top: 22px;
+   margin-left: 6px;
+   color: brown;
+   font-family: Helvetica, sans-serif;
+}
+
+.desc_text  {
+   color: black;
+   margin-left: 6px;
+   font-size: 15px;
+}
